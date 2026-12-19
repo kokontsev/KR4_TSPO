@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Проекты — Data Science</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html">Олег Коконцев · Data Science</a>
+
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="projects.html" aria-current="page">Проекты</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Учебные проекты</h1>
+        <p>Примеры задач, которые можно решать с помощью данных.</p>
+        
+        <div class="project-filters">
+            <label for="category-filter">Направление</label>
+
+            <select id="category-filter">
+                <option value="all">Все проекты</option>
+                <option value="ml">Машинное обучение</option>
+                <option value="analytics">Анализ данных</option>
+                <option value="nlp">Обработка текста</option>
+            </select>
+        </div>
+
+        <div class="projects-grid">
+            <article class="project-card" data-category="ml">
+                <span class="project-category">Машинное обучение</span>
+                <h2>Прогноз стоимости квартир</h2>
+                <p>
+                    Оценка стоимости жилья по площади,
+                    расположению и другим характеристикам.
+                </p>
+                <p class="project-stack">Python · Pandas · Scikit-learn</p>
+                <a href="project.html?id=housing">Подробнее</a>
+            </article>
+
+            <article class="project-card" data-category="analytics">
+                <span class="project-category">Анализ данных</span>
+                <h2>Анализ продаж магазина</h2>
+                <p>
+                    Изучение выручки, сезонности
+                    и популярных категорий товаров.
+                </p>
+                <p class="project-stack">Python · Pandas · Matplotlib</p>
+                <a href="project.html?id=sales">Подробнее</a>
+            </article>
+
+            <article class="project-card" data-category="nlp">
+                <span class="project-category">Обработка текста</span>
+                <h2>Классификация отзывов</h2>
+                <p>
+                    Определение положительной или отрицательной
+                    тональности отзыва.
+                </p>
+                <p class="project-stack">Python · Scikit-learn · NLP</p>
+                <a href="project.html?id=reviews">Подробнее</a>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <p>Учебное портфолио · 2026</p>
+    </footer>
+    <script src="projects.js"></script>
+</body>
+</html>
